@@ -1,3 +1,5 @@
+
+
 # MNIST-like datasets classifier
 Convolutional neural network to recognize symbols using a MNIST-like datasets
 
